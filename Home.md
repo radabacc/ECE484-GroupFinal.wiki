@@ -25,6 +25,6 @@ I could not properly electrify my part of the pinball machine. I would instead u
 ## Game Display 
 
 ## Launcher
-
+The launcher is made up of a 12v 2A push pull solenoid with a golf tee and piece of solid wood hot glued to the end. This launcher system is operated by a single pushbutton. You place the marble in the marble holder and then press the button to launch. One cool thing I found with testing was by changing how hard you press the button, changes how the ball launches.  
 ## Video Demo
 Watch a video of our live demo [here](https://www.youtube.com/shorts/9jrbsHquFu4) and to see how our interactive display/playfield operate click [here](https://www.youtube.com/shorts/xEU9RR8MMG0) !
