@@ -1,5 +1,13 @@
 # ECE484-GroupFinal 
 
+## Table of Contents
+1. [Price of Components](https://github.com/radabacc/ECE484-GroupFinal/wiki#price-of-components)
+2. [Flippers](https://github.com/radabacc/ECE484-GroupFinal/wiki#flippers)
+3. [Playfield](https://github.com/radabacc/ECE484-GroupFinal/wiki#playfield)
+4. [Scoreboard](https://github.com/radabacc/ECE484-GroupFinal/wiki#scoreboard)
+5. [Launcher](https://github.com/radabacc/ECE484-GroupFinal/wiki#launcher)
+6. [Video Demo](https://github.com/radabacc/ECE484-GroupFinal/wiki#video-demo)
+
 ## Price of Components 
 Flippers: 2 2A/12V/20N solenoids = $30, 2 Arduino Uno Rev3 = $50, 10 Pack of Transistors = $18, 25 Pack of 1N4007 Diodes = $6, 2 2A/12V Power Supply = $20, Resistor Kit = $10. Total = $134 give or take. For more information about each component click [here](https://github.com/apathybc/Project484/wiki#components-of-the-circuit) .
 <br><br>
