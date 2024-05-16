@@ -10,6 +10,13 @@ Launcher:
 Scoreboard:
 
 ## Flippers
-I could not e
+I could not properly electrify my part of the pinball machine. I would instead use the original cardboard paddles that came with the machine. They use a rubber band system, so when u press in the side paddle buttons the paddles move upward to hit the pinball. It is a very efficient and simple way of getting the paddles to operate. I also decorated them to match our beach theme. Read more about the paddles specifically [here](https://github.com/apathybc/Project484/wiki). Below is a picture of the paddles that I used in final product. ![](https://github.com/apathybc/Project484/blob/main/IMG_2056.jpeg)
+
+## Playfield 
+
+## Scoreboard 
+
+## Launcher
+
 ## Video Demo
-Watch a video of our live demo [here](https://www.youtube.com/shorts/9jrbsHquFu4) !
+Watch a video of our live demo [here](https://www.youtube.com/shorts/9jrbsHquFu4) and to see how our interactive scoreboard/playfield operate click [here](https://www.youtube.com/shorts/xEU9RR8MMG0) !
