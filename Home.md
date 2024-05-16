@@ -2,29 +2,29 @@
 
 ## Table of Contents
 1. [Price of Components](https://github.com/radabacc/ECE484-GroupFinal/wiki#price-of-components)
-2. [Flippers](https://github.com/radabacc/ECE484-GroupFinal/wiki#flippers)
+2. [Paddles](https://github.com/radabacc/ECE484-GroupFinal/wiki#flippers)
 3. [Playfield](https://github.com/radabacc/ECE484-GroupFinal/wiki#playfield)
-4. [Scoreboard](https://github.com/radabacc/ECE484-GroupFinal/wiki#scoreboard)
+4. [Game Display](https://github.com/radabacc/ECE484-GroupFinal/wiki#scoreboard)
 5. [Launcher](https://github.com/radabacc/ECE484-GroupFinal/wiki#launcher)
 6. [Video Demo](https://github.com/radabacc/ECE484-GroupFinal/wiki#video-demo)
 
 ## Price of Components 
-Flippers: 2 2A/12V/20N solenoids = $30, 2 Arduino Uno Rev3 = $50, 10 Pack of Transistors = $18, 25 Pack of 1N4007 Diodes = $6, 2 2A/12V Power Supply = $20, Resistor Kit = $10. Total = $134 give or take. For more information about each component click [here](https://github.com/apathybc/Project484/wiki#components-of-the-circuit) .
+Paddles: 2 2A/12V/20N solenoids = $30, 2 Arduino Uno Rev3 = $50, 10 Pack of Transistors = $18, 25 Pack of 1N4007 Diodes = $6, 2 2A/12V Power Supply = $20, Resistor Kit = $10. Total = $134 give or take. For more information about each component click [here](https://github.com/apathybc/Project484/wiki#components-of-the-circuit) .
 <br><br>
 Playfield: 
 <br><br>
-Launcher: 
+Game Display: 
 <br><br>
-Scoreboard:
+Launcher:
 
-## Flippers
+## Paddles
 I could not properly electrify my part of the pinball machine. I would instead use the original cardboard paddles that came with the machine. They use a rubber band system, so when u press in the side paddle buttons the paddles move upward to hit the pinball. It is a very efficient and simple way of getting the paddles to operate. I also decorated them to match our beach theme. Read more about the paddles specifically [here](https://github.com/apathybc/Project484/wiki). Below is a picture of the paddles that I used in final product. ![](https://github.com/apathybc/Project484/blob/main/IMG_2056.jpeg)
 
 ## Playfield 
 
-## Scoreboard 
+## Game Display 
 
 ## Launcher
 
 ## Video Demo
-Watch a video of our live demo [here](https://www.youtube.com/shorts/9jrbsHquFu4) and to see how our interactive scoreboard/playfield operate click [here](https://www.youtube.com/shorts/xEU9RR8MMG0) !
+Watch a video of our live demo [here](https://www.youtube.com/shorts/9jrbsHquFu4) and to see how our interactive display/playfield operate click [here](https://www.youtube.com/shorts/xEU9RR8MMG0) !
