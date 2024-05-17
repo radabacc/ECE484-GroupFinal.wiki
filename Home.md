@@ -9,7 +9,7 @@
 6. [Video Demo](https://github.com/radabacc/ECE484-GroupFinal/wiki#video-demo)
 
 ## Price of Components 
-Paddles: 2 2A/12V/20N solenoids = $30, 2 Arduino Uno Rev3 = $50, 10 Pack of Transistors = $18, 25 Pack of 1N4007 Diodes = $6, 2 2A/12V Power Supply = $20, Resistor Kit = $10. Total = $134 give or take. For more information about each component click [here.](https://github.com/runaroundsam/ECE484IndividualProj/wiki#components)
+Paddles: 2 2A/12V/20N solenoids = $30, 2 Arduino Uno Rev3 = $50, 10 Pack of Transistors = $18, 25 Pack of 1N4007 Diodes = $6, 2 2A/12V Power Supply = $20, Resistor Kit = $10. Total = $134 give or take. For more information about each component click [here.](https://github.com/apathybc/Project484/wiki#components-of-the-circuit)
 <br><br>
 Playfield: 
 <br><br>
