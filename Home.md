@@ -13,7 +13,7 @@ Paddles: 2 2A/12V/20N solenoids = $30, 2 Arduino Uno Rev3 = $50, 10 Pack of Tran
 <br><br>
 Playfield: 
 <br><br>
-Game Display: 
+Game Display: 1 Arduino - 30$, ! I2C_LCD - 15$, 2 NRF4L01 chips - 5$, some various wires and buttons - 5$. 
 <br><br>
 Launcher: 1 2A/12V/20N solenoids = $30, 1 Arduino Uno Rev3 = $25, 10 Pack of Transistors = $18, 25 Pack of 1N4007 Diodes = $6, 2A/12V Power Supply = $10, Resistor Kit = $10. Total = $100 if all bought separately. For more information about each component click [here](https://github.com/runaroundsam/ECE484IndividualProj/wiki#components).
 
@@ -23,6 +23,8 @@ I could not properly electrify my part of the pinball machine. I would instead u
 ## Playfield 
 
 ## Game Display 
+The game display is made up using two Arduinos communicating with the NRF4L01 transceiver chips. The one reads in values from 3 piezo vibration sensors
+to detect when a ball has gone in one of the holes. The "jackpot" hole increments then score by 3. The game is over when the score reaches 5, and it resets back to zero. 
 
 ## Launcher
 The launcher is made up of a push pull solenoid with a golf tee and piece of solid wood hot glued to the end. This launcher system is operated by a single pushbutton. You place the marble in the marble holder and then press the button to launch. This section puts the ball into the playfield.    
