@@ -21,20 +21,9 @@ Launcher: 1 2A/12V/20N solenoids = $30, 1 Arduino Uno Rev3 = $25, 10 Pack of Tra
 ## Paddles
 I could not properly electrify my part of the pinball machine. I would instead use the original cardboard paddles that came with the machine. They use a rubber band system, so when u press in the side paddle buttons the paddles move upward to hit the pinball. It is a very efficient and simple way of getting the paddles to operate. I also decorated them to match our beach theme. Read more about the paddles specifically [here](https://github.com/apathybc/Project484/wiki). Below is a picture of the paddles that I used in final product. ![](https://github.com/apathybc/Project484/blob/main/IMG_2056.jpeg)
 
-## Playfield 
-3 vibration sensors = 6.99 (had to buy the pack)
+## Play-field 
+The play field is designed with tubes and vibration sensors on the ends to detect marbles. When marble rolls over the sensor it send high output to the display section. A separate Arduino is also used to power a DC Motor that turns a wheel on the play field. Holes on the play field enter the marble into the tubes that have the vibration sensors.
 
-Tubing 10 ft. = $12.89 
-
-Electrical Tape = $2.99
-
-DC Motor w Module = $5.50
-
-Arduino Uno Rev 3 = $25.00
-
-Wires = 15$ all together 
-
-Total = 61.38
 ## Game Display 
 The game display is made up using two Arduinos communicating with the NRF4L01 transceiver chips. The one reads in values from 3 piezo vibration sensors
 to detect when a ball has gone in one of the holes. The "jackpot" hole increments then score by 3. The game is over when the score reaches 5, and it resets back to zero. 
