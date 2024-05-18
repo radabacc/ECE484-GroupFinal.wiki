@@ -13,6 +13,20 @@ Paddles: 2 2A/12V/20N solenoids = $30, 2 Arduino Uno Rev3 = $50, 10 Pack of Tran
 <br><br>
 Playfield: 
 
+3 vibration sensors = 6.99 (had to buy the pack)
+
+Tubing 10 ft. = $12.89 
+
+Electrical Tape = $2.99
+
+DC Motor w Module = $5.50
+
+Arduino Uno Rev 3 = $25.00
+
+Wires = 15$ all together 
+
+**Total = 61.38**
+
 <br><br>
 Game Display: 1 Arduino - 30$, ! I2C_LCD - 15$, 2 NRF4L01 chips - 5$, some various wires and buttons - 5$. 
 <br><br>
